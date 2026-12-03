@@ -8,7 +8,7 @@ def main():
     print("       VISHING DETECTION")
     print("================================")
 
-    # Step 1: Record audio
+    # Record audio
     print("\nStarting audio recording...")
 
     audio_file = record_audio()
@@ -17,7 +17,7 @@ def main():
         print("Recording failed.")
         return
 
-    # Step 2: Transcribe and save
+    # Transcribe and save
     print("\nProcessing recorded audio...")
 
     save_transcription(audio_file)
