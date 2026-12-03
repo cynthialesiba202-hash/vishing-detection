@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is Python-based cybersecurity project that explores the detection of voice phishing (vishing) attempts through audio recording, speech-to-text transcription, and analysis of suspicious language patterns i collected.
+This project is a Python-based cybersecurity project that explores the detection of voice phishing (vishing) attempts through audio recording, speech-to-text transcription, and analysis of suspicious language patterns i collected.
 
 This is just a prototype, and it combines audio processing, a MySQL research database, and rule-based detection techniques to identify potential social-engineering indicators in spoken conversations.
 
@@ -15,7 +15,7 @@ This is just a prototype, and it combines audio processing, a MySQL research dat
 - Compares transcripts against a curated database of researched vishing phrases.
 - Identifies preliminary indicators such as OTP requests, sensitive banking information requests, urgency, and suspicious approval requests.
 
-## Technologies
+## Technologies used
 
 - Python
 - MySQL
@@ -52,7 +52,7 @@ vishing_detection/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/cynthialesiba202-hash/vishing-detection
 cd vishing_detection
 ```
 
